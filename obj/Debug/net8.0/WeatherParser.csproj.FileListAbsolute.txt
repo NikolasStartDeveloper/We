@@ -1,0 +1,17 @@
+C:\Users\Nikdi\source\repos\WeatherParser\bin\Debug\net8.0\WeatherParser.exe
+C:\Users\Nikdi\source\repos\WeatherParser\bin\Debug\net8.0\WeatherParser.deps.json
+C:\Users\Nikdi\source\repos\WeatherParser\bin\Debug\net8.0\WeatherParser.runtimeconfig.json
+C:\Users\Nikdi\source\repos\WeatherParser\bin\Debug\net8.0\WeatherParser.dll
+C:\Users\Nikdi\source\repos\WeatherParser\bin\Debug\net8.0\WeatherParser.pdb
+C:\Users\Nikdi\source\repos\WeatherParser\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Nikdi\source\repos\WeatherParser\obj\Debug\net8.0\WeatherParser.csproj.AssemblyReference.cache
+C:\Users\Nikdi\source\repos\WeatherParser\obj\Debug\net8.0\WeatherParser.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nikdi\source\repos\WeatherParser\obj\Debug\net8.0\WeatherParser.AssemblyInfoInputs.cache
+C:\Users\Nikdi\source\repos\WeatherParser\obj\Debug\net8.0\WeatherParser.AssemblyInfo.cs
+C:\Users\Nikdi\source\repos\WeatherParser\obj\Debug\net8.0\WeatherParser.csproj.CoreCompileInputs.cache
+C:\Users\Nikdi\source\repos\WeatherParser\obj\Debug\net8.0\WeatherP.BA1395F7.Up2Date
+C:\Users\Nikdi\source\repos\WeatherParser\obj\Debug\net8.0\WeatherParser.dll
+C:\Users\Nikdi\source\repos\WeatherParser\obj\Debug\net8.0\refint\WeatherParser.dll
+C:\Users\Nikdi\source\repos\WeatherParser\obj\Debug\net8.0\WeatherParser.pdb
+C:\Users\Nikdi\source\repos\WeatherParser\obj\Debug\net8.0\WeatherParser.genruntimeconfig.cache
+C:\Users\Nikdi\source\repos\WeatherParser\obj\Debug\net8.0\ref\WeatherParser.dll
